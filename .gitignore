@@ -1,0 +1,32 @@
+# Visual Studio build artifacts and user files
+.vs/
+Debug/
+Release/
+x64/
+Win32/
+*.obj
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.idb
+*.tlog/
+*.lastbuildstate
+*.unsuccessfulbuild
+*.exe
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+UpgradeLog*.htm
+
+# Keep GLUT Win32 library and runtime DLL in Common/
+!Common/glut32.lib
+!Common/glut32.dll
+
+# Large media, packaged submission zip, and preserved original reference folder
+*.mp4
+*.zip
+Original_Materials/
