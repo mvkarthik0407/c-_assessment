@@ -26,7 +26,5 @@ UpgradeLog*.htm
 !Common/glut32.lib
 !Common/glut32.dll
 
-# Large media, packaged submission zip, and preserved original reference folder
-*.mp4
-*.zip
+# Preserved original reference folder
 Original_Materials/
